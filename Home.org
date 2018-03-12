@@ -3,7 +3,7 @@
   - Unity 5.3.0f4 (64-bit)
 
 * ファイル
-https://drive.google.com/drive/folders/1S7tQohVFKJ8QhF3a-rJ-PyF9JxswBGBD?usp=sharing
+[[https://drive.google.com/drive/folders/1S7tQohVFKJ8QhF3a-rJ-PyF9JxswBGBD?usp=sharing][google driveから取得]]
 
 * 操作方法
  - Game Startボタンで開始。
